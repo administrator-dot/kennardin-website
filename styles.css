@@ -287,17 +287,20 @@ border-color: #CC0000 !important;
 }
 .postal-history-layout {
   display: grid;
-  grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 160px) minmax(0, 1fr);
   gap: 1.25rem;
   align-items: start;
   padding: 1.25rem;
 }
 .postal-history-detail {
-  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
 }
 .postal-history-image {
   width: 100%;
-  max-width: 320px;
+  max-width: 160px;
+}
+.postal-history-detail .postal-history-image {
+  max-width: 190px;
 }
 .postal-history-image a {
   display: block;
@@ -348,7 +351,8 @@ border-color: #CC0000 !important;
     grid-template-columns: minmax(0, 1fr);
     padding: 1rem;
   }
-  .postal-history-image {
-    max-width: 270px;
+  .postal-history-image,
+  .postal-history-detail .postal-history-image {
+    max-width: 160px;
   }
 }
